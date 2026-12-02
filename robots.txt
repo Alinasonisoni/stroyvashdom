@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stroyvashdom.netlify.app/sitemap.xml
