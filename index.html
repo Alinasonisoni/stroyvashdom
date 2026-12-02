@@ -140,13 +140,32 @@ footer{margin-top:80px;padding-top:24px;border-top:1px solid #4a505b;color:#aab1
  .fab{display:none}
  .bar{position:fixed;inset:auto 0 0;z-index:60;display:grid;grid-template-columns:1fr 1.4fr;gap:8px;padding:11px 12px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.12)}
 }
+
+nav{position:absolute;left:50%;transform:translateX(-50%)}
+nav a.on{color:var(--wine)}
+.page{padding:calc(72px + clamp(40px,6vw,90px)) var(--pad) clamp(60px,8vw,120px);min-height:100svh}
+.page h1{font-size:clamp(40px,7.4vw,120px);font-weight:800;text-transform:uppercase;margin-bottom:clamp(32px,4vw,60px);max-width:1200px}
+.page .place{margin-bottom:16px}
+.two{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}
+.two img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.side p{font-size:19px;color:var(--graphite);margin-bottom:28px;max-width:460px}
+.side .btn{display:flex;width:100%;max-width:460px;margin-bottom:14px}
+.svc .more{display:inline-grid;place-items:center;width:40px;height:40px;margin-top:14px;border-radius:50%;background:var(--ink);color:#fff;transition:background .2s,transform .2s}
+.svc .more:hover{background:var(--wine);transform:translateX(4px)}
+.svc .more svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:1180px){nav{gap:22px}.logo{font-size:17px}}
+@media(max-width:980px){
+ nav{position:fixed;left:0;transform:none}
+ .two{grid-template-columns:1fr}
+}
+@media(max-width:560px){.page{padding-top:calc(64px + 28px)}.side .btn{max-width:none}}
 </style>
 </head>
 <body>
 
 <header>
  <a href="#top" class="logo"><img src="img/logo.png" alt="">СтройВашДом</a>
- <nav id="nav"><a href="#services">Услуги</a><a href="#about">О нас</a><a href="#free">Замер</a><a href="#contacts">Контакты</a></nav>
+ <nav id="nav"><a href="krovlya.html">Кровля</a><a href="fasady.html">Фасады</a><a href="zhestyanshik.html">Жестянщик и металлоизделия</a></nav>
  <a class="tel" href="tel:+77783351326" aria-label="Позвонить +7 778 335 13 26"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11 11 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg><span>+7 778 335 13 26</span></a>
  <button class="burger" aria-label="Меню" aria-expanded="false">☰</button>
 </header>
@@ -167,7 +186,7 @@ footer{margin-top:80px;padding-top:24px;border-top:1px solid #4a505b;color:#aab1
 
 <section class="services" id="services">
  <div class="head"><h2>Что мы делаем</h2><p>Берёмся за кровлю и фасад целиком: замеряем, изготавливаем нужные детали, монтируем и сдаём.</p></div>
- <div class="svc-grid"><article class="svc big"><img src="img/hero.webp" alt="Крыши" loading="lazy"><h3>Крыши</h3><p>Делаем новые и ремонтируем старые крыши любой сложности: стропильная система, металлочерепица, профлист.</p></article><article class="svc big"><img src="img/p05c.webp" alt="Фасады" loading="lazy"><h3>Фасады</h3><p>Обшиваем фасады и цоколь сайдингом, металлосайдингом и фасадными панелями под камень и кирпич. Делаем и многое другое.</p></article><article class="svc "><img src="img/p20.webp" alt="Беседки и веранды" loading="lazy"><h3>Беседки и веранды</h3><p>Строим беседки, веранды и террасы под ключ, от каркаса до отделки и кровли.</p></article><article class="svc "><img src="img/p14.webp" alt="Натуральное дерево" loading="lazy"><h3>Натуральное дерево</h3><p>Лестницы, ограждения, настилы и обшивка. Древесину обрабатываем защитными составами.</p></article><article class="svc "><img src="img/p06.webp" alt="Водосточная система" loading="lazy"><h3>Водосточная система</h3><p>Изготавливаем и устанавливаем водоотливы, откосы, уголки и другие элементы.</p></article><article class="svc "><img src="img/p01c.webp" alt="Услуги жестянщика" loading="lazy"><h3>Услуги жестянщика</h3><p>Изготавливаем по вашим размерам откосы, уголки, колпаки на трубы, отливы и коньки.</p></article></div>
+ <div class="svc-grid"><article class="svc big"><img src="img/hero.webp" alt="Крыши" loading="lazy"><h3>Крыши</h3><p>Делаем новые и ремонтируем старые крыши любой сложности: стропильная система, металлочерепица, профлист.</p><a class="more" href="krovlya.html" aria-label="Подробнее: Крыши"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></article><article class="svc big"><img src="img/p05c.webp" alt="Фасады" loading="lazy"><h3>Фасады</h3><p>Обшиваем фасады и цоколь сайдингом, металлосайдингом и фасадными панелями под камень и кирпич. Делаем и многое другое.</p><a class="more" href="fasady.html" aria-label="Подробнее: Фасады"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></article><article class="svc "><img src="img/p20.webp" alt="Беседки и веранды" loading="lazy"><h3>Беседки и веранды</h3><p>Строим беседки, веранды и террасы под ключ, от каркаса до отделки и кровли.</p></article><article class="svc "><img src="img/p14.webp" alt="Натуральное дерево" loading="lazy"><h3>Натуральное дерево</h3><p>Лестницы, ограждения, настилы и обшивка. Древесину обрабатываем защитными составами.</p></article><article class="svc "><img src="img/p06.webp" alt="Водосточная система" loading="lazy"><h3>Водосточная система</h3><p>Изготавливаем и устанавливаем водоотливы, откосы, уголки и другие элементы.</p></article><article class="svc "><img src="img/p01c.webp" alt="Услуги жестянщика" loading="lazy"><h3>Услуги жестянщика</h3><p>Изготавливаем по вашим размерам откосы, уголки, колпаки на трубы, отливы и коньки.</p><a class="more" href="zhestyanshik.html" aria-label="Подробнее: Услуги жестянщика"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></article></div>
 </section>
 
 <section class="about" id="about">
